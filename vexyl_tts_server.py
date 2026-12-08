@@ -142,8 +142,8 @@ VOICE_PRESETS = {
         "formal":  "Ram speaks in a formal, neutral tone with precise diction and moderate speed. The recording is of very high quality with no background noise.",
     },
     "sa-IN": {
-        "default": "Vasudha speaks in a calm, clear, and professional tone with a moderate speed. The recording is of very high quality with no background noise.",
-        "warm":    "Vasudha speaks in a warm and empathetic tone, slightly slow-paced for clarity. The recording is of very high quality with no background noise.",
+        "default": "Aryan speaks in a formal, neutral tone with precise diction and moderate speed. The recording is of very high quality with no background noise.",
+        "warm":    "Aryan speaks in a warm and empathetic tone, slightly slow-paced for clarity. The recording is of very high quality with no background noise.",
         "formal":  "Aryan speaks in a formal, neutral tone with precise diction and moderate speed. The recording is of very high quality with no background noise.",
     },
     "brx-IN": {

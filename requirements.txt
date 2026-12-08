@@ -4,8 +4,12 @@ transformers
 numpy
 safetensors
 
-# Audio encoding (libsndfile wrapper — WAV output)
+# Audio encoding & resampling
 soundfile
+soxr
+
+# SentencePiece pinned for protobuf 4.x compatibility
+sentencepiece==0.2.0
 
 # WebSocket server
 websockets>=16.0
